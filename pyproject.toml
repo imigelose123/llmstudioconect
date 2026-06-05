@@ -1,0 +1,9 @@
+[project]
+name = "llmstudio-conect"
+version = "0.1.0"
+description = "Programa que conecta a LM Studio con Gemma para consultar los 10 países más altos del mundo"
+requires-python = ">=3.8"
+dependencies = [
+    "openai>=1.0.0",
+    "requests>=2.0.0",
+]
